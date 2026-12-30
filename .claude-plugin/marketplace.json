@@ -1,0 +1,14 @@
+{
+  "name": "manoscritto-locale",
+  "description": "Marketplace locale per provare Manoscritto prima della pubblicazione.",
+  "owner": {
+    "name": "Alfonso Pescini"
+  },
+  "plugins": [
+    {
+      "name": "manoscritto",
+      "source": "./plugin",
+      "description": "Trova i buchi logici di un'app rispetto a ciò che deve fare."
+    }
+  ]
+}

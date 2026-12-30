@@ -1,0 +1,28 @@
+{
+  "name": "manoscritto",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "author": "Alfonso Pescini",
+  "description": "Claude Code plugin that audits logic gaps and asymmetric entry controls across sibling code paths using line-anchored manuscripts, deterministic control matrices, and isolated reviewers.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/onciopescini/manoscritto.git"
+  },
+  "keywords": [
+    "claude-code",
+    "claude-plugin",
+    "code-audit",
+    "logic-bugs",
+    "vibe-coding",
+    "asymmetric-controls",
+    "static-analysis",
+    "llm-evaluation"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test \"plugin/scripts/**/*.test.mjs\""
+  }
+}

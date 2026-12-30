@@ -1,0 +1,9 @@
+{
+  "name": "manoscritto",
+  "version": "0.1.0",
+  "description": "Trova i buchi logici di un'app rispetto a ciò che deve fare: intento, manoscritto ancorato al codice, revisori a contesto vuoto, prove con test.",
+  "author": {
+    "name": "Alfonso Pescini"
+  },
+  "keywords": ["review", "intento", "test", "vibe-coding"]
+}

@@ -1,0 +1,10 @@
+# Secrets: never in git
+.env
+.env.*
+*.pem
+*.key
+
+# Dependencies and caches
+node_modules/
+.cache/
+.manoscritto/
