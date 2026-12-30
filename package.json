@@ -23,6 +23,6 @@
     "node": ">=20"
   },
   "scripts": {
-    "test": "node --test \"plugin/scripts/**/*.test.mjs\""
+    "test": "node --test plugin/scripts/controlla-intento.test.mjs plugin/scripts/esiti.test.mjs plugin/scripts/filtro-segreti.test.mjs plugin/scripts/grafo.test.mjs plugin/scripts/lenti.test.mjs plugin/scripts/matrice.test.mjs plugin/scripts/scansione.test.mjs plugin/scripts/telemetria.test.mjs plugin/scripts/verifica.test.mjs"
   }
 }
